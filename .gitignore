@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Word temp files
+~$*.docx
+~$*.xlsx
+
+# Claude Code internal
+CLAUDE.md
